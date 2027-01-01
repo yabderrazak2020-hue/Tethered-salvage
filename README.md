@@ -1,7 +1,3 @@
-Bash
-cd /path/to/your/game-folder
-
-cat << 'EOF' > README.md
 # Tethered
 
 1–4 player co-op underwater salvage horror game where divers share physical oxygen tethers, haul heavy wrecks, and survive proximity-chat chaos.
